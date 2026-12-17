@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BrainAnalyzer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

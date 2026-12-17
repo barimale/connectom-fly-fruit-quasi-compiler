@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="gremlin/gremlin-server.yaml" />
+    <File Path="gremlin/tinkergraph-empty.properties" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Brain.Compilator/Brain.Compilator.csproj" Id="207c399e-3ae8-4bb8-85da-67e641367846" />
+  <Project Path="Brain.Compliator.UTs/Brain.Compliator.UTs.csproj" Id="9fe42dcb-0582-48e5-be15-46cec40cd7b6" />
+  <Project Path="BrainAnalyzer/BrainAnalyzer.csproj" />
+  <Project Path="ConnectomQuasiCompiler/ConnectomQuasiCompiler.csproj" Id="4904aac2-ae93-45d9-a369-e823908bbd2f" />
+</Solution>

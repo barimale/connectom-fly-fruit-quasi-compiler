@@ -1,0 +1,61 @@
+﻿<UserControl x:Class="ConnectomQuasiCompiler.Views.CreateOrOpenWorkspaceView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ConnectomQuasiCompiler.Views"
+             xmlns:molecules="clr-namespace:ConnectomQuasiCompiler.UserControls.Molecules"
+             xmlns:converters="clr-namespace:ConnectomQuasiCompiler.Converters"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Border BorderBrush="DarkGray" Background="#1E1E1E" BorderThickness="1" CornerRadius="5" Margin="20">
+        <Grid>
+            <!-- Definicja 1 kolumny -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Definicja 3 wierszy -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Grid.ColumnSpan="2" Background="#1E1E1E" BorderBrush="DarkGray" BorderThickness="0" Margin="2" CornerRadius="5">
+                <Label Content="Connectom Quasi Compiler" Margin="10" FontSize="40"/>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="1" Background="#1E1E1E" BorderBrush="DarkGray" BorderThickness="1" Margin="2" CornerRadius="5">
+                <molecules:InputWithBorwser
+                    WorkspaceName="{Binding WorkspaceName, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="1" Background="#1E1E1E" BorderBrush="DarkGray" BorderThickness="1" Margin="2" CornerRadius="5">
+                <molecules:MainPathWithBrowser
+                    MainPath="{Binding MainPath, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" />
+            </Border>
+
+            <Border Grid.Row="1" Grid.Column="0" Background="#1E1E1E" BorderBrush="DarkGray" BorderThickness="1" Margin="2" CornerRadius="5">
+                <molecules:InputNeuronsPathWithBrowser
+                    InputNeuronsPath="{Binding InputNeuronsPath, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="0" BorderBrush="DarkGray" BorderThickness="1" Margin="2" CornerRadius="5">
+                <molecules:OutputNeuronsPathWithBrowser
+                    OutputNeuronsPath="{Binding OutputNeuronsPath, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" />
+            </Border>
+            <!-- Wiersz 4: Przycisk -->
+            <Button Grid.Row="3" Grid.Column="1"
+                HorizontalAlignment="Right"
+                Content="Utwórz przestrzeń roboczą" 
+                Command="{Binding OpenCommand}" 
+                Margin="10" />
+            <Button Grid.Row="3" Grid.Column="0"
+                HorizontalAlignment="Left"
+                Content="Zamknij" 
+                Command="{Binding ExitCommand}" 
+                Margin="10" />
+        </Grid>
+    </Border>
+</UserControl>

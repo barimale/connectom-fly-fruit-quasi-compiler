@@ -1,0 +1,14 @@
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\bin\Debug\net10.0\Brain.Compilator.deps.json
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\bin\Debug\net10.0\Brain.Compilator.dll
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\bin\Debug\net10.0\Brain.Compilator.pdb
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.csproj.AssemblyReference.cache
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.GeneratedMSBuildEditorConfig.editorconfig
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.AssemblyInfoInputs.cache
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.AssemblyInfo.cs
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.csproj.CoreCompileInputs.cache
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.sourcelink.json
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.dll
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\refint\Brain.Compilator.dll
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Compilator.pdb
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\ref\Brain.Compilator.dll
+P:\AkademiaWSB-PhD\Programy\Mózg\BrainAnalyzer\Brain.Compilator\obj\Debug\net10.0\Brain.Co.63BB337A.Up2Date

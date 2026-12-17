@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\app.png" />
+    <None Remove="Resources\main-icon-16.png" />
+    <None Remove="Resources\main-icon-32.png" />
+    <None Remove="Resources\main-icon-96.png" />
+    <None Remove="Resources\splash-screen.jpg" />
+    <None Remove="Resources\splash-screen.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="C1.WPF.Themes.MaterialDark" Version="10.0.20262.61" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="MahApps.Metro" Version="2.4.11" />
+    <PackageReference Include="MahApps.Metro.IconPacks" Version="6.2.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.161" />
+    <PackageReference Include="Stateless" Version="5.20.1" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="11.0.0" />
+    <PackageReference Include="VirtualTreeView" Version="0.4.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Brain.Compilator\Brain.Compilator.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\main-icon-16.png" />
+    <Resource Include="Resources\main-icon-32.png" />
+    <Resource Include="Resources\main-icon-96.png" />
+    <Resource Include="Resources\splash-screen.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="UserControls\Atoms\" />
+    <Folder Include="UserControls\Pages\" />
+  </ItemGroup>
+
+</Project>

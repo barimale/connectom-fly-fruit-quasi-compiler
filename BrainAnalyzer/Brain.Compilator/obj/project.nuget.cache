@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "dgSpecHash": "BPVH9Y2crCs=",
+  "success": true,
+  "projectFilePath": "P:\\AkademiaWSB-PhD\\Programy\\Mózg\\BrainAnalyzer\\Brain.Compilator\\Brain.Compilator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dom\\.nuget\\packages\\graphviz.net\\1.0.0\\graphviz.net.1.0.0.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\graphx\\3.0.0\\graphx.3.0.0.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\gremlin.net\\3.8.2\\gremlin.net.3.8.2.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.msagl\\1.1.6\\microsoft.msagl.1.1.6.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.msagl.drawing\\1.1.6\\microsoft.msagl.drawing.1.1.6.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\neo4j.driver\\6.5.1\\neo4j.driver.6.5.1.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\polly\\8.5.1\\polly.8.5.1.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\polly.core\\8.5.1\\polly.core.8.5.1.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\quickgraphcore\\1.0.0\\quickgraphcore.1.0.0.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\quikgraph\\2.5.0\\quikgraph.2.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'GraphViz.NET 1.0.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0'. This package may not be fully compatible with your project.",
+      "projectPath": "P:\\AkademiaWSB-PhD\\Programy\\Mózg\\BrainAnalyzer\\Brain.Compilator\\Brain.Compilator.csproj",
+      "warningLevel": 1,
+      "filePath": "P:\\AkademiaWSB-PhD\\Programy\\Mózg\\BrainAnalyzer\\Brain.Compilator\\Brain.Compilator.csproj",
+      "libraryId": "GraphViz.NET",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+﻿<UserControl x:Class="ConnectomQuasiCompiler.UserControls.Organisms.LogView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:behaviours="clr-namespace:ConnectomQuasiCompiler.Behaviours"
+             xmlns:local="clr-namespace:ConnectomQuasiCompiler.UserControls.Organisms"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Label Content="Output" Grid.Row="0" Margin="10"/>
+        <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Visible"
+                      behaviours:AutoScrollBehavior.AutoScroll="True" Margin="10 0 0 0">
+            <ItemsControl ItemsSource="{Binding Logs}" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" />
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer> 
+    </Grid>
+</UserControl>

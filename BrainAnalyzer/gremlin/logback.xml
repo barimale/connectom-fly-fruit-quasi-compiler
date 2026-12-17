@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+    </appender>
+
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        logs/gremlin-server.log
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>
+                logs/gremlin-server.%d{yyyy-MM-dd}.log
+            </fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+    </appender>
+
+    <!-- Gremlin Server -->
+    <logger name="org.apache.tinkerpop.gremlin.server" level="DEBUG"/>
+
+    <!-- Gremlin Script Engine -->
+    <logger name="org.apache.tinkerpop.gremlin.groovy" level="DEBUG"/>
+
+    <!-- Netty -->
+    <logger name="io.netty" level="INFO"/>
+
+    <!-- Request processing -->
+    <logger name="org.apache.tinkerpop.gremlin.server.handler" level="DEBUG"/>
+
+    <!-- Graph operations -->
+    <logger name="org.apache.tinkerpop.gremlin.process" level="DEBUG"/>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+        <appender-ref ref="FILE"/>
+    </root>
+
+</configuration>
